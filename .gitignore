@@ -1,0 +1,28 @@
+# Compiled Object files
+*.o
+*.obj
+src/*.o
+src/**/*.o
+
+# Executables
+sysguard
+*.exe
+*.out
+*.app
+
+# Named Pipes
+*.fifo
+sysguard.fifo
+
+# Logs and Caches
+*.log
+*.sqlite
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

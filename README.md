@@ -18,8 +18,6 @@
 
 **SysGuard** is a production-inspired process supervisor written from scratch in pure C, without any external libraries. It spawns, monitors, and automatically restarts managed services when they crash — similar in spirit to `systemd` or `supervisord`, but engineered at the system-call level for educational clarity and maximum control.
 
-This project was built to demonstrate deep, practical knowledge of **Linux systems programming**, including process lifecycle management, POSIX signal handling, inter-process communication, and low-level file I/O — all concepts central to OS-level software engineering roles.
-
 ---
 
 ## ✨ Features
